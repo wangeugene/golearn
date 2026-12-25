@@ -72,4 +72,17 @@ go test ./...
 
 Use one module for the repository and a separate folder for each later exercise. Keep examples short; avoid adding a framework until there is a concrete reason.
 
+## Learning comments (Q&A)
+
+When a line puzzles you, put your original question or guess above the relevant code. Keep it unchanged when reviewing; add a short answer below it.
+
+```go
+// Q: Does := infer the type?
+//
+// A: Yes. It declares a variable and infers its type.
+count := 0
+```
+
+Use `// Q:` for your own notes, `// A:` for reviewed explanations, and `//` as a visual separator. Leave an empty line between separate Q&A pairs. Keep answers short and use a concrete example when helpful. If a question is unanswered, leave the `A:` line out until review.
+
 Official resources: [A Tour of Go](https://go.dev/tour/) and [Go tutorials](https://go.dev/doc/tutorial/).
