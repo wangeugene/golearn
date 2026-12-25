@@ -1,5 +1,6 @@
 package main
 
+// a package for standard output
 import "fmt"
 
 func sum(numbers []int) int {
